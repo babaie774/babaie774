@@ -49,6 +49,7 @@ The best first message: what you are building, your stack, and your timeline.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [nestjs-agent-skills](https://github.com/babaie774/nestjs-agent-skills) | 10 skills that help Claude Code and Codex write production-grade NestJS code, with check scripts, an example app with 43 tests, and a benchmark (0 unsafe migrations vs 3 without skills, +19% unit tests) | NestJS, TypeORM, BullMQ, Redis, Claude Code |
 | [TaskSync](https://github.com/babaie774/TaskSync) | Task management API with JWT auth, Redis caching, RabbitMQ events, Bull background jobs, rate limiting and Swagger docs | NestJS, Redis, RabbitMQ, Bull |
 | [invoice-service](https://github.com/babaie774/invoice-service) | Two microservices: invoices with daily sales reports, and an email service that sends the reports | NestJS, MongoDB, RabbitMQ, Docker |
 | [MicroMall](https://github.com/babaie774/MicroMall) | E-commerce backend split into Product, User and Order services | Node.js, Express, MongoDB, JWT, Docker |
