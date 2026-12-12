@@ -1,6 +1,6 @@
 # Case study: Talazo, a B2B gold marketplace built with AI agents
 
-**Talazo** ([talazo.ir](https://talazo.ir)) is an online marketplace for the gold and jewelry trade in Iran. I'm its Engineering Team Lead and have worked on it since March 2025.
+**Talazo** ([talazo.ir](https://talazo.ir)) is an online marketplace for the gold and jewelry trade in Iran. I'm its CTO and have worked on it since March 2025.
 
 ## The problem
 
