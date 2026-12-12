@@ -56,7 +56,7 @@ The best first message: what you are building, your stack, and your timeline.
 | [NestCommerce](https://github.com/babaie774/NestCommerce) | E-commerce API with products, cart, orders, categories and support tickets | NestJS, TypeORM, MySQL |
 | [FlexMart](https://github.com/babaie774/FlexMart) | E-commerce API with role-based access, stock management and order tracking | Express, TypeScript, MongoDB |
 
-**Building now (open source soon):** production-grade agent infrastructure in TypeScript and NestJS: secure MCP servers for online stores, human approval for agent actions, and multi-tenant agent backends.
+**Building now:** production-grade agent infrastructure in TypeScript and NestJS: secure MCP servers for online stores ([commerce-mcp](https://github.com/babaie774/commerce-mcp) is already open source), human approval for agent actions, and multi-tenant agent backends.
 
 ---
 
