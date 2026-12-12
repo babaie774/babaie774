@@ -3,7 +3,7 @@
 **AI-native full-stack engineer and engineering lead.** I build production backends and web apps with TypeScript, NestJS, Next.js, PostgreSQL and Redis, and I use AI coding agents to deliver the output of a larger team.
 
 - 8+ years building web products (since 2017)
-- Engineering Team Lead at Talazo, a B2B marketplace for the gold and jewelry industry
+- Engineering Team Lead at Talazo, a B2B marketplace for the gold and jewelry industry ([read the case study](TALAZO.md))
 - Based in Tehran (UTC+03:30), working remotely with at least 4 hours of overlap with Europe/UK
 
 ---
