@@ -1,69 +1,42 @@
-## Hi, I'm Alireza 👋
+## Hi, I'm Alireza
 
-**AI-native full-stack engineer and engineering lead.** I build production backends and web apps with TypeScript, NestJS, Next.js, PostgreSQL and Redis, and I use AI coding agents to deliver the output of a larger team.
+I'm a full-stack developer with 8+ years of experience. I work as the CTO at Talazo, a B2B marketplace for the gold and jewelry trade in Iran.
 
-- 8+ years building web products (since 2017)
-- CTO at Talazo, a B2B marketplace for the gold and jewelry industry ([read the case study](TALAZO.md))
-- Based in Tehran (UTC+03:30), working remotely with at least 4 hours of overlap with Europe/UK
+I built Talazo with a multi-agent setup ([read the case study](TALAZO.md)). Now I can take a project from zero to launch with AI agents, without a human team.
 
----
-
-### 💼 Hire me
-
-I'm open to **remote full-time roles, long-term contracts and freelance projects.**
-
-**What I can help you with**
-
-- **Backends that hold up under load:** NestJS APIs, PostgreSQL, Redis caching, background queues, event-driven services
-- **Real-time features:** chat, notifications and live updates over WebSockets
-- **Full-stack products:** Next.js frontends (SSR/SSG) connected to clean, well-tested APIs
-- **AI features inside your product:** LLM APIs, RAG with vector search, tool calling, multi-agent workflows, with cost and safety controls
-- **Technical leadership:** architecture plans, code review standards, and helping a small team ship faster with AI tools
-
-**How I work**
+### How I work with agents
 
 1. I write the spec and the architecture myself.
-2. I split the work into small tasks for AI agents (code, tests, review, docs).
-3. I review every change for architecture, security, edge cases and performance.
-4. You get clear written updates, small pull requests and working software.
+2. I split the work into small tasks for agents: code, tests, review and docs.
+3. I review every change before it ships.
 
-**Contact:** [Email](mailto:babaie774@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ali-reza-babaei) · [Telegram](https://t.me/ali_reza_babaei)
+### Code samples
 
-The best first message: what you are building, your stack, and your timeline.
+These repos show how I work. They aren't finished products.
 
----
+- **[nestjs-agent-skills](https://github.com/babaie774/nestjs-agent-skills):** 13 skills that help coding agents write safer NestJS code. They cover migrations, auth, queues, caching, tests and MCP servers. The repo has an example shop API with 43 tests, and a benchmark that runs the same tasks with and without the skills.
+- **[commerce-mcp](https://github.com/babaie774/commerce-mcp):** an MCP server that lets an AI agent search a store, fill a cart and ask to check out. A person approves the exact total before any stock moves. It has 173 tests. It's a demo, so don't run it in production.
+- **[Iran-geography-data](https://github.com/babaie774/Iran-geography-data):** 31 provinces, 385 cities and 1,084 neighborhoods of Iran as JSON, each with a center point.
 
-### 🧰 Tech stack
+### What I've learned so far
 
-**Languages:** TypeScript, JavaScript  
-**Backend:** Node.js, NestJS, Express, REST, GraphQL, WebSockets, microservices, message queues (RabbitMQ, Bull)  
-**Frontend:** React, Next.js, Redux, SWR, Tailwind CSS, MUI, Electron  
-**Data:** PostgreSQL, MongoDB, Redis, TypeORM, Prisma  
-**DevOps:** Docker, Kubernetes, CI/CD, Prometheus, Grafana  
-**Testing:** Jest, Cypress  
-**AI:** LLM APIs, RAG, tool calling, multi-agent workflows, Claude Code, Cursor
+- **Skills didn't make the agent more correct.** In my first 10-task benchmark, it passed every hidden test with and without them. With the skills, unsafe migration warnings went from 3 to 0 and I got 19% more unit tests, but each task took about twice as long.
+- **Safety belongs on the server, not in the prompt.** In commerce-mcp the agent has no approve tool, so it can't approve its own order.
+- **Agents retry, so writes need a key.** In my test, 20 parallel retries with the same key add the item to the cart once.
 
----
+### Open source
 
-### 📌 Selected projects
+- [nestjs/mcp](https://github.com/nestjs/mcp): server instructions that can change per server instance ([#69](https://github.com/nestjs/mcp/pull/69)) and an extensions option ([#76](https://github.com/nestjs/mcp/pull/76)), both merged.
+- [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect): a fix for a French safety filter that blocked a normal shop question ([#258](https://github.com/tensorpass/aiconnect/pull/258)), merged.
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [nestjs-agent-skills](https://github.com/babaie774/nestjs-agent-skills) | 12 skills that help Claude Code and Codex write production-grade NestJS code (TypeORM or Prisma), with check scripts, an example app with 43 tests, and a benchmark (0 unsafe migrations vs 3 without skills, +19% unit tests) | NestJS, TypeORM, BullMQ, Redis, Claude Code |
-| [TaskSync](https://github.com/babaie774/TaskSync) | Task management API with JWT auth, Redis caching, RabbitMQ events, Bull background jobs, rate limiting and Swagger docs | NestJS, Redis, RabbitMQ, Bull |
-| [invoice-service](https://github.com/babaie774/invoice-service) | Two microservices: invoices with daily sales reports, and an email service that sends the reports | NestJS, MongoDB, RabbitMQ, Docker |
-| [MicroMall](https://github.com/babaie774/MicroMall) | E-commerce backend split into Product, User and Order services | Node.js, Express, MongoDB, JWT, Docker |
-| [NestCommerce](https://github.com/babaie774/NestCommerce) | E-commerce API with products, cart, orders, categories and support tickets | NestJS, TypeORM, MySQL |
-| [FlexMart](https://github.com/babaie774/FlexMart) | E-commerce API with role-based access, stock management and order tracking | Express, TypeScript, MongoDB |
+### Tools I use most
 
-**Building now:** production-grade agent infrastructure in TypeScript and NestJS: secure MCP servers for online stores ([commerce-mcp](https://github.com/babaie774/commerce-mcp) is already open source), human approval for agent actions, and multi-tenant agent backends.
+TypeScript, Node.js, NestJS, React, Next.js, PostgreSQL, Redis, BullMQ, WebSockets, Docker, MCP
 
----
+### Working together
 
-### ✍️ What I write about
+I'm open to remote work worldwide. If you think we'd be a good fit, send me a message with what you're building and your stack.
 
-- Why Clean Architecture (ports and adapters) finally made sense to me in NestJS
-- How we chose a load balancing algorithm for a WebSocket chat service
-- How to find independent feature folders in a NestJS codebase
+### Say hello
 
-I also teach programming and system design in Persian on YouTube (since 2024).
+I live in Tehran (UTC+3:30). If you're working on something similar, I'd like to hear how you do it: [LinkedIn](https://www.linkedin.com/in/ali-reza-babaei) · [Telegram](https://t.me/ali_reza_babaei) · [Email](mailto:babaie774@gmail.com)
