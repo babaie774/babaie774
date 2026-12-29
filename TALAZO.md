@@ -25,8 +25,8 @@ Stack: TypeScript, Next.js, NestJS, PostgreSQL, Redis, background queues, WebSoc
 
 The daily Talazo work that usually takes a full 8-hour day now takes me **under an hour**.
 
-## What this means for you
+## What I can do now
 
-If you're a founder who needs an MVP, or a small team that needs extra engineering hands for a while, this is how I'd work for you: a clear plan first, small changes you can follow, and every line reviewed by me before it ships.
+I can take a project from zero to launch with AI agents, without a human team. I start with a clear plan, keep the changes small, and review every line before it ships.
 
 **Contact:** [Email](mailto:babaie774@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ali-reza-babaei)
